@@ -1,0 +1,141 @@
+/* Role Management Page */
+.role-management-page {
+  animation: fadeIn 0.3s ease;
+}
+
+.role-management-page .page-header p {
+  margin-top: var(--spacing-sm);
+  font-size: var(--font-size-base);
+}
+
+.roles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.role-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all var(--transition-base);
+}
+
+.role-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.role-card-header {
+  padding: var(--spacing-xl);
+  background: rgba(255, 255, 255, 0.02);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.permission-count {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.role-card-body {
+  padding: var(--spacing-xl);
+}
+
+.permission-group {
+  margin-bottom: var(--spacing-lg);
+}
+
+.permission-group:last-child {
+  margin-bottom: 0;
+}
+
+.permission-group h4 {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--spacing-sm);
+}
+
+.permission-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.permission-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-xs) 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.permission-check {
+  color: var(--color-success);
+  font-weight: bold;
+}
+
+.permission-matrix {
+  margin-top: var(--spacing-2xl);
+}
+
+.permission-matrix h2 {
+  margin-bottom: var(--spacing-lg);
+}
+
+.matrix-table-container {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  overflow-x: auto;
+}
+
+.matrix-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.matrix-table th,
+.matrix-table td {
+  padding: var(--spacing-md);
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.matrix-table thead th {
+  background: var(--color-surface-elevated);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.matrix-table .group-header td {
+  background: rgba(255, 255, 255, 0.02);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.matrix-cell {
+  text-align: center;
+}
+
+.has-permission {
+  color: var(--color-success);
+  font-weight: bold;
+  font-size: var(--font-size-lg);
+}
+
+.no-permission {
+  color: var(--color-text-muted);
+}
