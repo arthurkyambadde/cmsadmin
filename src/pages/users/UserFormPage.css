@@ -1,0 +1,14 @@
+/* User Pages */
+.user-list-page,
+.user-form-page {
+  animation: fadeIn 0.3s ease;
+}
+
+.user-form {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  max-width: 600px;
+}
